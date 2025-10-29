@@ -1,0 +1,102 @@
+.box {
+   width: 70px;
+   height: 40px;
+   border-radius: 10px;
+   background-color: #0f172aa1;
+   box-shadow: 0px 0px 6px 1px rgba(0, 0, 0, 0.75) inset;
+   -webkit-box-shadow: 0px 0px 6px 1px rgba(0, 0, 0, 0.75) inset;
+   -moz-box-shadow: 0px 0px 6px 1px rgba(0, 0, 0, 0.75) inset;
+   position: absolute;
+   right: 50px;
+   top: 20px;
+
+   button {
+      margin-top: 5px;
+      margin-left: 5px;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background-color: #ffffff;
+      border: 2px solid black;
+      box-shadow: 0px 0px 6px 1px rgba(0, 0, 0, 0.75) inset;
+      -webkit-box-shadow: 0px 0px 6px 1px rgba(0, 0, 0, 0.75) inset;
+      -moz-box-shadow: 0px 0px 6px 1px rgba(0, 0, 0, 0.75) inset;
+   }
+}
+
+.all_items {
+   margin-top: 10px;
+   display: flex;
+   flex-wrap: wrap;
+   justify-content: center;
+   align-items: center;
+   gap: 15px;
+}
+
+.product_box {
+   width: 170px;
+   height: auto;
+   padding: 10px;
+   background-color: rgba(255, 255, 255, 0.85);
+   border-radius: 16px;
+   border: 2px solid #c5d0e6;
+   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product_box:hover {
+   transform: translateY(-5px);
+   box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.product_box img {
+   width: 100px;
+}
+
+.details {
+   height: 180px;
+   display: flex;
+   flex-direction: column;
+   justify-content: space-around;
+   text-align: center;
+}
+
+.details h2 {
+   font-size: 16px;
+   font-weight: 600;
+   color: #1e293b;
+}
+
+.details p {
+   font-size: 10px;
+   font-weight: 400;
+   color: #475569;
+   overflow-y: hidden; 
+   max-height: 50px;
+}
+
+.details h3 {
+   font-size: 14px;
+   font-weight: 700;
+   color: #0284c7;
+}
+
+.details button {
+   border-radius: 5px;
+   padding: 4px 8px;
+   font-weight: 500;
+   background-color: #0284c7;
+   color: #ffffff;
+   border: none;
+   cursor: pointer;
+   transition: all 0.2s ease;
+}
+
+.details button:hover {
+   background-color: #0369a1;
+   color: #ffffff;
+   box-shadow: 0px 4px 8px 1px rgba(30, 27, 27, 0.3);
+}

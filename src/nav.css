@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+nav{
+ @apply bg-transparent text-white px-15 flex justify-between items-center 
+}
+
+nav img{
+  @apply w-30
+}
+
+nav .search_box{
+  @apply flex items-center relative
+}
+
+nav .search_box #search{
+  @apply bg-white text-black text-[16px] rounded-2xl p-[8px] w-[400px] outline-1 
+}
+
+nav .search_box button{
+  @apply text-black absolute top-[8px] right-[14px] hover:cursor-pointer
+}
+
+nav ul{
+  @apply flex items-center gap-[35px]
+}
+
+nav ul a{
+  @apply px-[10px] py-[5px] rounded-[20px] font-medium hover:bg-[#40414d9e] transition-all duration-300
+}
